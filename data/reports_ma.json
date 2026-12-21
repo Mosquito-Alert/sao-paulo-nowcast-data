@@ -1,0 +1,149 @@
+{
+  "region": "sao-paulo",
+  "pulled": "2026-12-21 16:53",
+  "reports": 162,
+  "types": ["adult", "bite", "site"],
+  "reports_by_type": {
+    "adult": 82,
+    "bite": 74,
+    "site": 6
+  },
+  "adults_by_species": {
+    "albopictus": 0,
+    "aegypti": 2,
+    "japonicus": 0,
+    "koreicus": 0,
+    "culex": 0,
+    "other": 14,
+    "none": 66
+  },
+  "adults_validated": 16,
+  "species": ["aegypti", "albopictus"],
+  "reports_by_species": {
+    "aegypti": 2,
+    "albopictus": 0
+  },
+  "first_day": "2016-03-29",
+  "last_day": "2026-12-10",
+  "by_year": [
+    {
+      "year": 2024,
+      "species": "aegypti",
+      "reports": 2
+    }
+  ],
+  "by_year_type": [
+    {
+      "year": 2016,
+      "type": "adult",
+      "reports": 2
+    },
+    {
+      "year": 2018,
+      "type": "adult",
+      "reports": 1
+    },
+    {
+      "year": 2020,
+      "type": "adult",
+      "reports": 9
+    },
+    {
+      "year": 2020,
+      "type": "bite",
+      "reports": 7
+    },
+    {
+      "year": 2021,
+      "type": "adult",
+      "reports": 15
+    },
+    {
+      "year": 2021,
+      "type": "bite",
+      "reports": 15
+    },
+    {
+      "year": 2021,
+      "type": "site",
+      "reports": 2
+    },
+    {
+      "year": 2022,
+      "type": "adult",
+      "reports": 2
+    },
+    {
+      "year": 2022,
+      "type": "bite",
+      "reports": 9
+    },
+    {
+      "year": 2022,
+      "type": "site",
+      "reports": 1
+    },
+    {
+      "year": 2023,
+      "type": "adult",
+      "reports": 13
+    },
+    {
+      "year": 2023,
+      "type": "bite",
+      "reports": 15
+    },
+    {
+      "year": 2024,
+      "type": "adult",
+      "reports": 22
+    },
+    {
+      "year": 2024,
+      "type": "bite",
+      "reports": 13
+    },
+    {
+      "year": 2024,
+      "type": "site",
+      "reports": 2
+    },
+    {
+      "year": 2025,
+      "type": "adult",
+      "reports": 11
+    },
+    {
+      "year": 2025,
+      "type": "bite",
+      "reports": 9
+    },
+    {
+      "year": 2026,
+      "type": "adult",
+      "reports": 7
+    },
+    {
+      "year": 2026,
+      "type": "bite",
+      "reports": 6
+    },
+    {
+      "year": 2026,
+      "type": "site",
+      "reports": 1
+    }
+  ],
+  "area": {
+    "name": "São Paulo",
+    "outline": "data/geo/area.geojson",
+    "centre": {
+      "lat": -23.5505,
+      "lon": -46.6333
+    },
+    "radius_km": null
+  },
+  "digits": 4,
+  "rule": "Every report that Mosquito Alert's participation page counts for the region (https://labs.mosquitoalert.com/participation/): the latest version of each report, adult mosquitoes, bites and breeding sites, made inside the region's outline and inside the outline the page counts the country's reports in since the app's launch; reports their participants deleted are left out. An adult carries its identification once Mosquito Alert's experts, or its AI with high confidence, have made one (validated: by the experts). Positions rounded to 4 decimals of a degree (about 10 m); days in the region's time zone.",
+  "source": "Mosquito Alert (https://www.mosquitoalert.com)"
+}

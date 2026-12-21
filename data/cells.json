@@ -1,0 +1,14 @@
+{
+  "cells": 62,
+  "step_degrees": 0.1,
+  "measure": "smart_trap_catch",
+  "years": [2026],
+  "first_day": "2026-01-01",
+  "last_day": "2026-12-14",
+  "provisional": ["2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21"],
+  "model": "weather_only",
+  "issue_date": "2026-12-21",
+  "asof": "2026-12-14",
+  "held": "an input of the day beyond the weather the model was fitted on, held at the edge of what it has seen",
+  "mark_held": true
+}
