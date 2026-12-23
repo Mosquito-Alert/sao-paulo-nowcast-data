@@ -1,6 +1,7 @@
 {
 "type": "FeatureCollection",
-"name": "sao-paulo",
+"name": "cells",
+"xy_coordinate_resolution": 1e-05,
 "features": [
 { "type": "Feature", "properties": { "cell": "pa4a685a5df87", "latitude": -23.9, "longitude": -46.9, "sea": false }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -46.85, -23.85 ], [ -46.85243, -23.85 ], [ -46.85145, -23.85064 ], [ -46.85, -23.85149 ], [ -46.85, -23.85 ] ] ] } },
 { "type": "Feature", "properties": { "cell": "p74bc2158a4ee", "latitude": -23.9, "longitude": -46.8, "sea": false }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -46.85, -23.85 ], [ -46.85, -23.85149 ], [ -46.83518, -23.86015 ], [ -46.81842, -23.8689 ], [ -46.80122, -23.87689 ], [ -46.7836, -23.8841 ], [ -46.76562, -23.89049 ], [ -46.75, -23.89525 ], [ -46.75, -23.85 ], [ -46.85, -23.85 ] ] ] } },
