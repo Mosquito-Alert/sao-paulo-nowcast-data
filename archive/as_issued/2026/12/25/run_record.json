@@ -1,0 +1,62 @@
+{
+  "region": "sao-paulo",
+  "tier": "T1",
+  "issue_date": "2026-12-25",
+  "asof": "2026-12-17",
+  "started": "2026-12-25 09:55:51",
+  "inputs": {
+    "weather": "2026-12-17",
+    "smart_traps": "2023-05-14",
+    "mosquito_alert_reports": "2026-12-24"
+  },
+  "weather": {
+    "source": "ERA5-Land (Copernicus Climate Data Store, point time series): 2 m temperature and dewpoint, 10 m wind; ECMWF IFS (Open-Meteo) for the provisional days and the hours",
+    "points": [
+      {
+        "latitude": -23.5,
+        "longitude": -46.6
+      },
+      {
+        "latitude": -23.5,
+        "longitude": -46.7
+      },
+      {
+        "latitude": -23.6,
+        "longitude": -46.6
+      },
+      {
+        "latitude": -23.6,
+        "longitude": -46.7
+      }
+    ],
+    "cells": null,
+    "last_hour_utc": "2026-12-18 23:00",
+    "correction": {
+      "first_day": "2026-12-05",
+      "last_day": "2026-12-18"
+    },
+    "forecast_overlap": {
+      "hours": 48,
+      "t": 0,
+      "d": 0,
+      "w": 0
+    }
+  },
+  "devices": 2,
+  "model": {
+    "type": "weather_only",
+    "source": null,
+    "trap_hours": 11791,
+    "devices": 2,
+    "nb_size": 0.64402330463008,
+    "fixed": {
+      "(Intercept)": -2.457,
+      "wind_z": 0.0349,
+      "rh_dm_z": -0.2889,
+      "rh_monthly_z": 0.5267
+    }
+  },
+  "new_dates": [],
+  "draws": 200,
+  "notes": ["provisional days: weather beyond the range of the fit held at its edge (temperature on 24 Dec, 25 Dec)", "hourly forecast: weather beyond the range of the fit held at its edge (temperature on 25 Dec, 26 Dec, 27 Dec, 29 Dec, 30 Dec, 31 Dec)", "the newest trap data are from 2023-05-14, 1313 days before the as-of date"]
+}
