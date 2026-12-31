@@ -11,7 +11,7 @@ updated every morning. The site's own code is in
 being built, and the files below may change.
 
 The estimates adapt the smart-trap model of the article *Nowcasting, Hindcasting, and Forecasting Urban Vector
-Mosquitoes for Public Health Decision-Making* (Palmer et al., submitted), developed for Barcelona, to two traps that
+Mosquitoes for Public Health Decision-Making* (Palmer et al., [preprint](https://doi.org/10.64898/2026.12.19.775505)), developed for Barcelona, to two traps that
 each ran a few months in four Brazilian cities: São Paulo (December 2021 to March 2022), Santos (April to October
 2022), Brasília (September 2022 to January 2023) and Rio de Janeiro (February to May 2023), places inferred from each
 trap's own thermometer. Every morning the model is fitted again to all their hours, every hour counted, night as day,
@@ -67,7 +67,7 @@ ECMWF's IFS model (ECMWF, CC BY 4.0), from [Open-Meteo](https://open-meteo.com/)
 ## How to cite
 
 Palmer JRB, Eritja R, Sanpera-Calbet I, Montalvo T, Encarnação J, Michaelakis A, Molina I, Bartumeus F.
-Nowcasting, Hindcasting, and Forecasting Urban Vector Mosquitoes for Public Health Decision-Making. Submitted.
+Nowcasting, Hindcasting, and Forecasting Urban Vector Mosquitoes for Public Health Decision-Making. Preprint, bioRxiv: [doi:10.64898/2026.12.19.775505](https://doi.org/10.64898/2026.12.19.775505).
 Code: [doi:10.5281/zenodo.24609858](https://doi.org/10.5281/zenodo.24609858).
 
 ## Funding
