@@ -5,11 +5,11 @@
   "measure": "smart_trap_catch",
   "years": [2026],
   "first_day": "2026-01-01",
-  "last_day": "2026-12-23",
-  "provisional": ["2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31"],
+  "last_day": "2026-12-24",
+  "provisional": ["2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01"],
   "model": "weather_only",
-  "issue_date": "2026-12-31",
-  "asof": "2026-12-23",
+  "issue_date": "2027-01-01",
+  "asof": "2026-12-24",
   "held": "an input of the day beyond the weather the model was fitted on, held at the edge of what it has seen",
   "mark_held": true
 }
