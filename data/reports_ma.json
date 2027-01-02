@@ -1,6 +1,6 @@
 {
   "region": "sao-paulo",
-  "pulled": "2026-12-31 23:00",
+  "pulled": "2027-01-01 23:00",
   "reports": 162,
   "types": ["adult", "bite", "site"],
   "reports_by_type": {
